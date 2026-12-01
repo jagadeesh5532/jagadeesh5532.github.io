@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://jg-moments.com/seabrook-senior-beach-portraits.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://images.pixieset.com/238668721/57657399cd889d5ea0c5fbb960d71625-xxlarge.jpg</image:loc></image:image>
+    <image:image><image:loc>https://images.pixieset.com/238668721/09861e9858fe0cc1bcb9bec2b537dd29-xxlarge.jpg</image:loc></image:image>
+    <image:image><image:loc>https://images.pixieset.com/238668721/f7a69a9e55de1b8cd2c5d3bdfea03b24-xxlarge.jpg</image:loc></image:image>
+    <image:image><image:loc>https://images.pixieset.com/238668721/876cb96d256ca38eaf094deeedf058e1-xxlarge.jpg</image:loc></image:image>
+    <image:image><image:loc>https://images.pixieset.com/238668721/27c9880e23fce0bfca112ffc02f3f885-xxlarge.jpg</image:loc></image:image>
+    <image:image><image:loc>https://images.pixieset.com/238668721/f13317034909198a52acd60f480e265d-xxlarge.jpg</image:loc></image:image>
+    <image:image><image:loc>https://images.pixieset.com/238668721/69910803f83407043b85ec022462b56e-xxlarge.jpg</image:loc></image:image>
+    <image:image><image:loc>https://images.pixieset.com/238668721/6abd58e44a5829234f2005aea353fe54-xxlarge.jpg</image:loc></image:image>
+    <image:image><image:loc>https://images.pixieset.com/238668721/78d107eb1d0b999a9612ac2ec6d8781d-xxlarge.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://jg-moments.com/ruby-michael-wedding.html</loc>
     <lastmod>2026-10-30</lastmod>
     <changefreq>monthly</changefreq>
