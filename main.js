@@ -669,7 +669,7 @@ if (track) {
 
   function loadIndex() {
     if (!indexPromise) {
-      indexPromise = fetch('search-index.json?v=3')
+      indexPromise = fetch('search-index.json?v=4')
         .then(r => r.json())
         .then(j => { pages = j; return j; })
         .catch(() => { pages = []; return []; });
