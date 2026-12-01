@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://jg-moments.com/jackie-family-portraits.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://images.pixieset.com/238668721/2988fb2df5fec1d257ea8e2ca389e0df-xxlarge.jpg</image:loc></image:image>
+    <image:image><image:loc>https://images.pixieset.com/238668721/6708360d462f3e99e71d0a178aac5730-xxlarge.jpg</image:loc></image:image>
+    <image:image><image:loc>https://images.pixieset.com/238668721/d360c30e665d872165499a28c079cecd-xxlarge.jpg</image:loc></image:image>
+    <image:image><image:loc>https://images.pixieset.com/238668721/f57d891ce1c6916d11f087fa58368ed3-xxlarge.jpg</image:loc></image:image>
+    <image:image><image:loc>https://images.pixieset.com/238668721/c1583b69f71da5e59929ecbcac64c2f7-xxlarge.jpg</image:loc></image:image>
+    <image:image><image:loc>https://images.pixieset.com/238668721/5c62521864c8598203d8324b5ad2acc2-xxlarge.jpg</image:loc></image:image>
+    <image:image><image:loc>https://images.pixieset.com/238668721/f4607673cbeb8383bd767caffbd00ebb-xxlarge.jpg</image:loc></image:image>
+    <image:image><image:loc>https://images.pixieset.com/238668721/0a75b80e200887d17b680561266cc889-xxlarge.jpg</image:loc></image:image>
+    <image:image><image:loc>https://images.pixieset.com/238668721/cf8db779819acf4a3e5a5c4467c4006a-xxlarge.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://jg-moments.com/seabrook-senior-beach-portraits.html</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
