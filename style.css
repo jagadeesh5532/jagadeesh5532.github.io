@@ -845,8 +845,11 @@ div.review-card p { color: var(--prose); }
 .loc-item h3 { font-family: var(--font-display); font-weight: 400; font-size: 1.22rem;
   color: var(--text); margin-bottom: .4rem; }
 .loc-item p { color: var(--prose); font-size: .93rem; line-height: 1.75; margin: 0 0 .45rem 0; }
-.loc-item a { color: var(--saffron); text-decoration: none; font-size: .85rem;
+.loc-item a { display: block; width: fit-content; max-width: 100%; margin: 0 0 .5rem 0;
+  color: var(--saffron); text-decoration: none; font-size: .85rem; line-height: 1.5;
   border-bottom: 1px solid rgba(194,73,27,0.35); }
+.loc-item .loc-sub { margin: 1rem 0 .45rem 0; font-size: .7rem; letter-spacing: .2em;
+  text-transform: uppercase; color: var(--text-muted, #b9a995); font-weight: 600; }
 .loc-item a:hover { border-bottom-color: var(--saffron); }
 
 @media (max-width: 800px) {
