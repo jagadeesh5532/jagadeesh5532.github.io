@@ -338,12 +338,14 @@
     .svc-label { position:absolute; left:0; right:0; bottom:0; background:rgba(var(--surface),.86); padding:.85rem 1rem; text-align:center; font-size:.72rem; letter-spacing:.14em; text-transform:uppercase; font-weight:600; color:var(--text); transition:background .3s ease; }
     .svc-card:hover .svc-label { background:rgba(255,107,0,.9); }
     /* album rows: one album per row, alternating sides (photo left, then right, then left...) */
-    .album-rows { padding:0 6%; margin-top:2.5rem; display:flex; flex-direction:column; gap:2.4rem; }
-    .album-row { display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,1fr); gap:2.6rem; align-items:center; padding-bottom:2.4rem; border-bottom:1px solid var(--border); }
+    /* One fixed-width column: stops the photo from ballooning on wide/zoomed-out screens */
+    .work-head, .album-rows { max-width:1240px; margin-left:auto; margin-right:auto; padding-left:6%; padding-right:6%; box-sizing:border-box; }
+    .album-rows { margin-top:2.5rem; display:flex; flex-direction:column; gap:2.4rem; }
+    .album-row { display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,1fr); gap:2.6rem; align-items:stretch; padding-bottom:2.4rem; border-bottom:1px solid var(--border); }
     .album-row:last-child { border-bottom:none; padding-bottom:0; }
     .album-row:nth-child(even) { grid-template-columns:minmax(0,1fr) minmax(0,1.05fr); }
     .album-row:nth-child(even) .album-photo { order:2; }
-    .album-photo { width:100%; aspect-ratio:4/3; }
+    .album-photo { width:100%; aspect-ratio:4/3; min-height:300px; align-self:stretch; }
     .album-photo img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
     .album-info { display:flex; flex-direction:column; justify-content:center; min-width:0; }
     .album-info h3 { font-family:var(--font-display); font-weight:400; font-size:clamp(1.6rem,2.8vw,2.2rem); line-height:1.15; color:var(--text); margin-bottom:.8rem; }
@@ -356,7 +358,7 @@
     .album-link { align-self:flex-start; font-size:.78rem; letter-spacing:.16em; text-transform:uppercase; font-weight:600; color:var(--saffron); text-decoration:none; border-bottom:1px solid rgba(186,70,25,.4); padding-bottom:2px; }
     .album-link:hover { border-bottom-color:var(--saffron); }
     /* tablets and phones: photo always on top, text below, no side switching */
-    @media(max-width:900px){ .album-rows{padding:0 4%; gap:2.2rem;}
+    @media(max-width:900px){ .work-head, .album-rows{padding-left:4%; padding-right:4%;} .album-rows{gap:2.2rem;} .album-photo{min-height:0; align-self:auto;}
       .album-row, .album-row:nth-child(even){ grid-template-columns:1fr; gap:1.2rem; }
       .album-row:nth-child(even) .album-photo{ order:0; }
  }
@@ -493,7 +495,7 @@
   <div class="trust-item"><div class="trust-big">Houston, TX</div><div class="trust-small">&amp; surrounding areas</div></div>
 </div>
 <section id="work" class="section" style="padding:4rem 0 3rem 0;">
-  <div style="padding:0 6%;">
+  <div class="work-head">
     <div class="section-eyebrow">What I Shoot</div>
     <h2 class="section-title">Explore the <em>Work</em></h2>
     <p class="section-desc">Every session gets the same attention, whether it's a full wedding day or a single headshot. Here is what each album covers, and what clients say about it.</p>
