@@ -1,5 +1,66 @@
 [
   {
+    "url": "/corporate/quote/",
+    "title": "Request a Corporate Photography Quote",
+    "description": "Request a quote for corporate photography. Reply within 24 hours.",
+    "keywords": [
+      "quote",
+      "corporate",
+      "booking"
+    ]
+  },
+  {
+    "url": "/corporate/offices-and-stores/",
+    "title": "Office, Store & Commercial Photography, Houston",
+    "description": "Office, team, retail store and open house photography with a planned shot list.",
+    "keywords": [
+      "office",
+      "store",
+      "commercial",
+      "retail",
+      "team"
+    ]
+  },
+  {
+    "url": "/corporate/headshots/",
+    "title": "Corporate & Team Headshots, Houston",
+    "description": "On-location team and executive headshots in daylight, consistent for websites and LinkedIn.",
+    "keywords": [
+      "headshots",
+      "team headshots",
+      "executive",
+      "linkedin"
+    ]
+  },
+  {
+    "url": "/corporate/events/",
+    "title": "Corporate Event & Conference Photography, Houston",
+    "description": "Conference, VIP red carpet, open house and non-profit event photography with a second photographer and fast galleries.",
+    "keywords": [
+      "conference",
+      "corporate event",
+      "vip",
+      "red carpet",
+      "open house",
+      "non-profit"
+    ]
+  },
+  {
+    "url": "/corporate/",
+    "title": "Corporate Photography in Houston",
+    "description": "Corporate photographer in Houston, The Woodlands and Katy: conferences, VIP events, store openings, team headshots and office shoots.",
+    "keywords": [
+      "corporate",
+      "business",
+      "conference",
+      "vip",
+      "red carpet",
+      "store opening",
+      "headshots",
+      "office"
+    ]
+  },
+  {
     "url": "goodrich-jones-woods-family-portraits.html",
     "title": "Family Portraits in the Woods, W. Goodrich Jones State Forest, Conroe",
     "description": "Family portraits in the pine woods at W. Goodrich Jones State Forest in Conroe, Texas, with a large, patient, laughing family, by Joyful & Graceful Moments.",
