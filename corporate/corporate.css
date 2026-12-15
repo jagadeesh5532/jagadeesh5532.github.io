@@ -39,7 +39,7 @@ p.t{color:#33373e;max-width:760px;margin-bottom:16px;font-size:1.04rem}
 .tile::after{content:"";position:absolute;inset:auto 0 0 0;height:58%;background:linear-gradient(transparent,rgba(0,0,0,.78))}
 .tile span{position:absolute;left:16px;right:16px;bottom:16px;z-index:2;font-family:'Cormorant Garamond',Georgia,serif;font-size:1.55rem;line-height:1.1}
 .tile span i{display:block;font:500 .68rem 'Inter',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-l);margin-top:7px;font-style:normal}
-.wcs{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.wcs{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
 .wc{display:block;text-decoration:none}.wc .im{aspect-ratio:4/5;overflow:hidden;background:#ddd}.wc img{width:100%;height:100%;object-fit:cover;transition:transform .6s}.wc:hover img{transform:scale(1.05)}
 .wc b{display:block;font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:1.3rem;margin-top:10px;line-height:1.15}
 .wc i{font-style:normal;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600}
